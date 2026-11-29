@@ -9,6 +9,8 @@ https://huggingface.co/datasets/yahikoyama/weather2-data/
 
 largest_temp_range_top10.csv contains the top 10 cities with the largest historical temperature range observed in the Weather2 database, including maximum temperature, minimum temperature, and occurrence dates.
 
+https://github.com/yahikoyama/weather2/tree/main/CSV
+
 
 ## 👉 **Live Global Weather Report — EN / JP / RU / ZH / KO / VI / AR / PT‑BR**
 ### https://yahikoyama.github.io/weather2/
