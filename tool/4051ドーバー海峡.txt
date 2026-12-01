@@ -1,0 +1,13 @@
+City Code          : 4051
+City English Name  : Strait of Dover
+City Japanese Name : ドーバー海峡
+Country Code       : XX
+Country Full Name  : English Channel
+Latitude           : 51.0000
+Longitude          : 1.5000
+Chinese Name       : 多佛尔海峡
+Korean Name        : 도버 해협
+Russian Name       : Дуврский пролив
+Vietnamese Name    : Eo bien Dover
+Arabic Name        : مضيق دوفر
+Portuguese Name    : Estreito de Dover

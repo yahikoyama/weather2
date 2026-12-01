@@ -1,0 +1,13 @@
+City Code          : 4052
+City English Name  : Strait of Malacca
+City Japanese Name : マラッカ海峡
+Country Code       : XX
+Country Full Name  : Strait of Malacca
+Latitude           : 2.5000
+Longitude          : 101.0000
+Chinese Name       : 马六甲海峡
+Korean Name        : 말라카 해협
+Russian Name       : Малаккский пролив
+Vietnamese Name    : Eo bien Malacca
+Arabic Name        : مضيق ملقا
+Portuguese Name    : Estreito de Malaca

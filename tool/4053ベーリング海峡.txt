@@ -1,0 +1,13 @@
+City Code          : 4053
+City English Name  : Bering Strait
+City Japanese Name : ベーリング海峡
+Country Code       : XX
+Country Full Name  : Arctic Ocean
+Latitude           : 65.9000
+Longitude          : -168.9000
+Chinese Name       : 白令海峡
+Korean Name        : 베링 해협
+Russian Name       : Берингов пролив
+Vietnamese Name    : Eo bien Bering
+Arabic Name        : مضيق بيرينغ
+Portuguese Name    : Estreito de Bering

@@ -1,0 +1,13 @@
+City Code          : 4050
+City English Name  : Strait of Hormuz
+City Japanese Name : ホルムズ海峡
+Country Code       : XX
+Country Full Name  : Persian Gulf
+Latitude           : 26.5667
+Longitude          : 56.2500
+Chinese Name       : 霍尔木兹海峡
+Korean Name        : 호르무즈 해협
+Russian Name       : Ормузский пролив
+Vietnamese Name    : Eo bien Hormuz
+Arabic Name        : مضيق هرمز
+Portuguese Name    : Estreito de Ormuz
