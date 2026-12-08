@@ -1,0 +1,13 @@
+City Code          : 4054
+City English Name  : Sanriku Sea Surface +2m Air
+City Japanese Name : 三陸沖海面+2m
+Country Code       : XX
+Country Full Name  : Northwest Pacific Ocean
+Latitude           : 39.0000
+Longitude          : 143.5000
+Chinese Name       : 三陆近海海面上2米
+Korean Name        : 산리쿠 앞바다 해면 +2m
+Russian Name       : Воздух на высоте 2 м над поверхностью моря Санрику
+Vietnamese Name    : Khong khi cao 2m tren mat bien ngoai khoi Sanriku
+Arabic Name        : الهواء على ارتفاع مترين فوق سطح البحر قبالة سانريكو
+Portuguese Name    : Ar a 2 m acima da superficie do mar ao largo de Sanriku

@@ -1,0 +1,13 @@
+City Code          : 4055
+City English Name  : Chile Sea Surface +2m Air
+City Japanese Name : チリ沖海面+2m
+Country Code       : XX
+Country Full Name  : Southeast Pacific Ocean
+Latitude           : -35.0000
+Longitude          : -75.0000
+Chinese Name       : 智利近海海面上2米
+Korean Name        : 칠레 앞바다 해면 +2m
+Russian Name       : Воздух на высоте 2 м над поверхностью моря у побережья Чили
+Vietnamese Name    : Khong khi cao 2m tren mat bien ngoai khoi Chile
+Arabic Name        : الهواء على ارتفاع مترين فوق سطح البحر قبالة تشيلي
+Portuguese Name    : Ar a 2 m acima da superficie do mar ao largo do Chile

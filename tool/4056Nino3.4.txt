@@ -1,0 +1,13 @@
+City Code          : 4056
+City English Name  : ENSO Nino3.4 Sea Surface +2m Air
+City Japanese Name : ENSOニーニョ3.4海域海面+2m
+Country Code       : XX
+Country Full Name  : Equatorial Pacific Ocean
+Latitude           : 0.0000
+Longitude          : -140.0000
+Chinese Name       : ENSO尼诺3.4海域海面上2米
+Korean Name        : ENSO 니뇨 3.4 해역 해면 +2m
+Russian Name       : Воздух на высоте 2 м над поверхностью моря в районе ENSO Nino 3.4
+Vietnamese Name    : Khong khi cao 2m tren mat bien khu vuc ENSO Nino 3.4
+Arabic Name        : الهواء على ارتفاع مترين فوق سطح البحر في منطقة نينيو 3.4
+Portuguese Name    : Ar a 2 m acima da superficie do mar na regiao ENSO Nino 3.4
