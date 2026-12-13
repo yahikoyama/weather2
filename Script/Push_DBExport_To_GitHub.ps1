@@ -70,7 +70,15 @@ Write-Host "Git Add..."
 
 git add CSV/DBExport/*.csv
 
+if ($LASTEXITCODE -ne 0)
+{
+    throw "git add failed."
+}
+
+# ==================================================
 # 変更確認
+# ==================================================
+
 $status = git status --porcelain
 
 if ([string]::IsNullOrWhiteSpace($status))
@@ -93,6 +101,39 @@ Write-Host "Git Commit..."
 
 git commit -m $CommitMessage
 
+if ($LASTEXITCODE -ne 0)
+{
+    throw "git commit failed."
+}
+
+# ==================================================
+# Fetch
+# ==================================================
+
+Write-Host ""
+Write-Host "Git Fetch..."
+
+git fetch origin
+
+if ($LASTEXITCODE -ne 0)
+{
+    throw "git fetch failed."
+}
+
+# ==================================================
+# Pull Rebase
+# ==================================================
+
+Write-Host ""
+Write-Host "Git Pull Rebase..."
+
+gitebase origin main
+
+if ($LASTEXITCODE -ne 0)
+{
+    throw "git pull --rebase failed."
+}
+
 # ==================================================
 # Push
 # ==================================================
@@ -102,7 +143,18 @@ Write-Host "Git Push..."
 
 git push origin main
 
+if ($LASTEXITCODE -ne 0)
+{
+    throw "git push failed."
+}
+
+# ==================================================
+# 完了
+# ==================================================
+
 Write-Host ""
 Write-Host "========================================"
 Write-Host "GitHub Upload Completed"
 Write-Host "========================================"
+
+git status
