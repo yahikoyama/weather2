@@ -91,3 +91,6 @@
 "4051","Strait of Dover","ドーバー海峡","51","1.5","XX"
 "4052","Strait of Malacca","マラッカ海峡","2.5","101","XX"
 "4053","Bering Strait","ベーリング海峡","65.9","-168.9","XX"
+"4054","Sanriku Sea Surface +2m Air","三陸沖海面+2m","39","143.5","XX"
+"4055","Chile Sea Surface +2m Air","チリ沖海面+2m","-35","-75","XX"
+"4056","ENSO Nino3.4 Sea Surface +2m Air","ENSOニーニョ3.4海域海面+2m","0","-140","XX"
