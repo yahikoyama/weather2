@@ -127,12 +127,13 @@ if ($LASTEXITCODE -ne 0)
 Write-Host ""
 Write-Host "Git Pull Rebase..."
 
-gitebase origin main
+git pull --rebase origin main
 
 if ($LASTEXITCODE -ne 0)
 {
     throw "git pull --rebase failed."
 }
+
 
 # ==================================================
 # Push
