@@ -1,0 +1,13 @@
+City Code : 4057
+City English Name : Hotan
+City Japanese Name : ホータン
+Country Code : CN
+Country Full Name : China
+Latitude : 37.1206
+Longitude : 79.9231
+Chinese Name : 和田
+Korean Name : 허톈
+Russian Name : Хотан
+Vietnamese Name : Hòa Điền
+Arabic Name : خوتان
+Portuguese Name : Hotan

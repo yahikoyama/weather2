@@ -1,0 +1,13 @@
+City Code : 4058
+City English Name : Kashgar
+City Japanese Name : カシュガル
+Country Code : CN
+Country Full Name : China
+Latitude : 39.4704
+Longitude : 75.9898
+Chinese Name : 喀什
+Korean Name : 카슈가르
+Russian Name : Кашгар
+Vietnamese Name : Kashgar
+Arabic Name : كاشغر
+Portuguese Name : Kashgar
