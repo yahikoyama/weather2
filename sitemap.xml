@@ -832,4 +832,8 @@
     <loc>https://yahikoyama.github.io/weather2/Historical/historical_20261222.html</loc>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://yahikoyama.github.io/weather2/Historical/historical_20261223.html</loc>
+    <priority>0.5</priority>
+  </url>
 </urlset>
