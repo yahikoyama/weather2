@@ -1,0 +1,1 @@
+PowerShell -ExecutionPolicy RemoteSigned -File "C:\weather\Script\Upload_Monthly_Ranking_To_GitHub.ps1"

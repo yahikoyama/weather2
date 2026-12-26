@@ -1,0 +1,1 @@
+PowerShell -ExecutionPolicy RemoteSigned -File "C:\weather\Script\Export_Monthly_Ranking.ps1"
