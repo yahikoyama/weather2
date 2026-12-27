@@ -921,6 +921,11 @@
                       "name":  "jp_result_mail_20261226.txt"
                   },
                   {
+                      "date":  "2026-12-27",
+                      "path":  "Historical/jp_result_mail_20261227.txt",
+                      "name":  "jp_result_mail_20261227.txt"
+                  },
+                  {
                       "date":  "2026-06-15",
                       "path":  "Historical/weekly_20260615_20260621.txt",
                       "name":  "weekly_20260615_20260621.txt"
@@ -1054,6 +1059,11 @@
                       "date":  "2026-12-14",
                       "path":  "Historical/weekly_20261214_20261220.txt",
                       "name":  "weekly_20261214_20261220.txt"
+                  },
+                  {
+                      "date":  "2026-12-21",
+                      "path":  "Historical/weekly_20261221_20261227.txt",
+                      "name":  "weekly_20261221_20261227.txt"
                   }
               ]
 }
