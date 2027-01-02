@@ -951,6 +951,11 @@
                       "name":  "jp_result_mail_20270101.txt"
                   },
                   {
+                      "date":  "2027-01-02",
+                      "path":  "Historical/jp_result_mail_20270102.txt",
+                      "name":  "jp_result_mail_20270102.txt"
+                  },
+                  {
                       "date":  "2026-06-15",
                       "path":  "Historical/weekly_20260615_20260621.txt",
                       "name":  "weekly_20260615_20260621.txt"
